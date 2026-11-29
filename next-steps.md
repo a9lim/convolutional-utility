@@ -239,6 +239,15 @@ Independent research, not prerequisites for the post.
   tests: couples split into time slices unless `c ≲ 8/T²`; idealized uniform recall keeps
   persons together at every length below `c = B/4`. Next: heavy-tailed kernels between the two, and the
   commensurability test (rated overlap, future-self continuity, coupling).
+- **Sign-blind agents** (`notes/sign-blind.md`, exploring). Felt utility `|·|` ("Nietzschean")
+  or `−|·|` ("Buddhist"). On base utility alone they are exact antagonists: biphasic memory
+  gives the first withdrawal, escalation and death when intensity ends, and the second relief
+  and a long calm epilogue, still antinatal. On the whole felt moment they are mirrors, and
+  valence comes back: both prefer sustained outcomes with the sign of the net echo mass, so
+  pleasure without adaptation and pain once it outweighs the echoes; well-foundedness tightens
+  to `|M| < 1`, with a runaway past it. Next: news (convexity should make the first want
+  surprises and the second avoid them), the dial between the ordinary agent and each
+  endpoint, momentary selves under the whole placement.
 - **In discussion:** the extensions menu, `notes/extensions-menu.md`.
 
 ## Parked (a9)
